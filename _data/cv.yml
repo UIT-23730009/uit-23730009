@@ -2,96 +2,86 @@
   type: map
   contents:
     - name: Full Name
-      value: Albert Einstein
+      value: Quang Cuong Huynh
     - name: Date of Birth
-      value: 14th March 1879
+      value: 03rd November 1996
     - name: Languages
-      value: English, German
+      value: Vietnamese, English
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
+    - title: Computer Science Major (Undergraduate)
+      institution: University of Information Technology, Ho Chi Minh City, Vietnam
+      year: 2014 - 2018
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
+        - Completed key Computer Science foundational courses including Algorithms, Database Systems, and Network Security.
+        - Had to pause formal study before graduation due to personal and financial circumstances but continued self-study and professional training online.
+    - title: Microsoft Azure Security Engineer Associate (AZ-500)
+      institution: Microsoft / Coursera Professional Certificate
+      year: 2025
+      description:
+        - Completed online professional training in cloud security management and compliance.
+        - Focused on Azure-based security controls, identity management, and incident response automation.
+        - title: Continuing Learning
           contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
+            - Actively pursuing advanced certificates in DevSecOps, Cloud Infrastructure, and AI integration.
+            - Exploring modern backend, containerization, and CI/CD deployment pipelines.
 
 - title: Experience
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Independent Developer & Cloud Security Learner
+      institution: Self-directed, Online
+      year: 2020 - Present
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
+        - Designed and deployed multi-module applications using Docker, GitHub Actions, and Kubernetes.
+        - Created automated pipelines for testing, building, and container image deployment to GHCR.
+        - Integrated observability and security best practices into Node.js and web app projects.
+        - title: Contributions
           contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
+            - Developed workflow templates for CI/CD and multi-image builds.
+            - Experimented with secure middleware setups, IDPS log forwarding, and runtime security in containers.
+    - title: Junior Web Developer
+      institution: Freelance / Startup collaboration
+      year: 2018 - 2020
       description:
-        - Description 1.
-        - Description 2.
-
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
+        - Worked on full-stack JavaScript applications with React and Express.js.
+        - Assisted in API design, environment configuration, and build optimization using Vite and SWC.
 
 - title: Open Source Projects
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: <a href="https://github.com/quangcuongh">DevOps & Cloud Security Experiments</a>
+      year: 2023-now
+      description: Personal GitHub projects exploring DevOps workflows, container security, and infrastructure automation with Node.js and Docker.
 
 - title: Honors and Awards
   type: time_table
   contents:
-    - year: 1921
+    - year: 2024
       items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
+        - Coursera Professional Training Scholarship (Cloud & Security Track)
+    - year: 2025
       items:
-        - Max Planck Medal
+        - Microsoft Azure Security Engineer Associate (AZ-500) Certificate
 
 - title: Academic Interests
   type: nested_list
   contents:
-    - title: Topic 1.
+    - title: Cloud Security & DevSecOps
       items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+        - Infrastructure as Code and secure CI/CD pipelines.
+        - Identity and access management, zero-trust, and security compliance automation.
+    - title: Software Engineering & System Design
       items:
-        - Description 1.
-        - Description 2.
+        - Distributed systems, container orchestration, and microservice architecture.
+        - Observability, logging, and monitoring in production-grade systems.
+    - title: AI Integration & Automation
+      items:
+        - Intelligent automation for testing, deployment, and threat detection.
 
 - title: Other Interests
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - <u>Hobbies:</u> Researching Warhammer 40K lore, writing sci-fi mythos, studying Eastern philosophy, exploring urban planning and system design.

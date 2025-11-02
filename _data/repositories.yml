@@ -1,14 +1,14 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - UIT-23730009
+  - QuangCuong-Huynh
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - UIT-23730009/uit-23730009
+  - QuangCuong-Huynh/devops-capstone-project
+  - /UIT-23730009/KubernetesSubmissions
+  - /QuangCuong-Huynh/Back-end-Development-Capstone
+  - /QuangCuong-Huynh/devops-capstone-project
+  - /QuangCuong-Huynh/tdd-bdd-final-project
+  - /QuangCuong-Huynh/ats_clean_onion
